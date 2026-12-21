@@ -12,7 +12,7 @@ I'm not a software engineer. I started out as a paralegal at the Crown Prosecuti
 
 **What's here**
 
-- [`legal-ops-playbooks`](https://github.com/Myrianthi-k/legal-ops-playbooks): generic, sanitised templates for a clause playbook and a data-licensing playbook, plus notes on how I structure AI-assisted contract review. Nothing in it comes from a real client or deal.
+- [`legal-ops-playbooks`](https://github.com/Myrianthi-k/legal-ops-playbooks): a data licensing playbook for licensees, covering clause wording, fallbacks and escalation triggers for the issues that matter most, plus a step-by-step method for running a review with it. The drafting is generic and doesn't come from any real client or deal.
 
 **Tools I use day to day:** Claude, Confluence, Jira, Notion, Power Automate, Zapier, PandaDoc, Google Workspace.
 
